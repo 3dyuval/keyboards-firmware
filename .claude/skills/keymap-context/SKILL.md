@@ -39,7 +39,7 @@ Exception: undo is `z` in nvim, `u` in yazi (z=zoxide conflict).
 
 ### Keyboard Firmware
 
-- Shared layout: `config/graphite.dtsi`
+- Shared ZMK layout: `config/graphite.dtsi` (the Iris QMK board is separate: `keyboards/keebio/iris_lm/k1/keymaps/graphite/keymap.c`)
 - Corne keymap (36-key): `config/corne.keymap`
 - Totem keymap (38-key): `config/totem.keymap`
 - Eyelash keymap (42-key): `boards/eyelashperipherals/eyelash_corne/eyelash_corne.keymap`
@@ -72,7 +72,7 @@ Exception: undo is `z` in nvim, `u` in yazi (z=zoxide conflict).
 
 ## Keyboard Design
 
-- Three key counts: 36-key (Corne), 38-key (Totem), 42-key (Eyelash Corne)
+- ZMK key counts: 36-key (Corne), 38-key (Totem), 42-key (Eyelash Corne); plus a QMK board, 56-key (Keebio Iris LM)
 - Layers: BASE(0), NUM(1), SYM(2), SYS(3)
 - Shift mod-morphs merge layers (shift+number = symbol, shift+punctuation = alternate)
 - Left thumb: CTRL (hold/ESC tap), SYM layer, SPACE
